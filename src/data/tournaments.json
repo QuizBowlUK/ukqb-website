@@ -114,14 +114,17 @@
     "location": "University of Birmingham"
   },
   {
-    "name": "ARCADIA",
-    "id": "arcadia",
+    "name": "BUZZKILL",
+    "id": "buzzkill",
     "dots": 2,
     "eligibility": "closed",
     "date": "16 Jan 2027",
     "location": {
       "Northern": "University of Manchester",
       "Southern": "University of Warwick"
+    },
+    "link": {
+      "Forum post": "https://hsquizbowl.org/forums/viewtopic.php?p=413876#p413876"
     }
   },
   {
