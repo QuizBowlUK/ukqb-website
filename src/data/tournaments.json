@@ -130,7 +130,11 @@
     "dots": 3,
     "eligibility": "closed",
     "date": "30 Jan 2027",
-    "location": "Imperial College London"
+    "location": "Imperial College London",
+    "link": {
+      "Team signup": "https://docs.google.com/forms/d/e/1FAIpQLSdXPR7WyE3fEjAy0f4ZWyMrj6ezh_M9aT6frNYNtnBoaQtWVQ/viewform?usp=dialog",
+      "Moderator signup": "https://docs.google.com/forms/d/e/1FAIpQLSdFtrZONMsA81K1mOz_3b07OXr6XEl7eJjflnfs0DXWrhGWSQ/viewform?usp=publish-editor"
+    }
   },
   {
     "name": "Winter Novice",
