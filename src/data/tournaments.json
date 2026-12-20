@@ -111,7 +111,10 @@
     "dots": 3,
     "eligibility": "open",
     "date": "9 Jan 2027",
-    "location": "University of Birmingham"
+    "location": "University of Birmingham",
+    "link": {
+      "Forum post": "https://hsquizbowl.org/forums/viewtopic.php?p=415229#p415229"
+    }
   },
   {
     "name": "BUZZKILL",
