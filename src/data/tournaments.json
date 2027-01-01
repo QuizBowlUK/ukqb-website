@@ -185,7 +185,10 @@
     "dots": 3,
     "eligibility": "closed",
     "date": "6 Mar 2027",
-    "location": "University of Birmingham"
+    "location": "University of Birmingham",
+    "link": {
+      "Forum post": "https://hsquizbowl.org/forums/viewtopic.php?p=415364#p415364"
+    }
   },
   {
     "name": "WaShBowl IV",
